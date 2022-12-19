@@ -8,11 +8,12 @@
 | Software & Approach | Headword Search | Fulltext Search | Transliteration | License Cost | Hosting Cost | Other Costs | Dev Effort | UI Customization | Custom Backend Logic | Customize DB if Required | OOTB APIs & Customization | Admin Authoring Interface & Customization | 
 | ------------- | ------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
 | DictMaker | <Empty>  |                |                |                |                |                |                |                |                |                |                |                |
-| Mediawiki | Content Cell  |                |                |                |                |                |                |                |                |                |                |                |
-| Docusaurus | Content Cell  |                |                |                |                |                |                |                |                |                |                |                |
+| Mediawiki | <Empty>  |                |                |                |                |                |                |                |                |                |                |                |
+| Docusaurus?? | <Empty>  |                |                |                |                |                |                |                |                |                |                |                |
+|.     ??      | <Empty>  |                |                |                |                |                |                |                |                |                |                |                |
 
 
-## Application from Scratch
+## Pros: Application from Scratch
 
 ### Option 1
 
